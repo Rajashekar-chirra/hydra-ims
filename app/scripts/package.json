@@ -1,0 +1,21 @@
+{
+  "name": "@workspace/scripts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "hello": "tsx ./src/hello.ts",
+    "seed-inventory": "tsx ./src/seed-inventory.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "seed-admin": "tsx src/seed-admin.ts"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^3.0.0",
+    "@types/node": "catalog:",
+    "@workspace/db": "workspace:*",
+    "tsx": "catalog:"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3"
+  }
+}
